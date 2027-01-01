@@ -2,17 +2,66 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Website</title>
+  <title>Danny's cafe</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;600;800&display=swap">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body style = "background-color:#F2F1EE; font-family:system-ui;">
-  
-  <h1 style = "font-size:80px; text-align:center;"> Danny's Cafe </h1>
-  <p style = "text-align:center; color:gray;"> This is the best cafe in Africa and some parts of 
-    Europe </p>
-  <h2> Our Story </h2>
-  <p> This cafe started way back in 2024 by three senior six vacists in Kulambiro.</p>
-  <p> These were Tipopamungu Daniel, Kintu John , and Nakigudde Barbra. </p>
-  <img style = "border-radius:20px;" src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400">
-  
+<body>
+  <div id="hero">
+    <h1>Danny's Café</h1>
+    <p class="tagline">Fresh coffee, warm croissants, and the best pancakes in town.</p>
+    <p><a href="#menu">See the menu</a></p>
+  </div>
+
+  <div class="card" id="story">
+    <h2>Our Story</h2>
+    <p>Danny opened this little café in 2020 with one coffee machine and a big dream.</p>
+    <p>Today we bake everything fresh every morning, right here in our own kitchen.</p>
+  </div>
+
+  <img src="https://www.w3schools.com/w3images/coffeeshop.jpg" alt="Our café with wooden tables" width="400" style="border-radius:20px;">
+
+  <div class="card" id="specials">
+    <h2>Today's Specials</h2>
+    <p><strong>Pancake stack</strong> with maple syrup. Was <del>UGX 50,000</del>, now only <ins>UGX 30000</ins>!</p>
+    <p>Try our <mark>new</mark> <em>cherry croissant</em>. It sells out fast.</p>
+  </div>
+
+  <div class="card">
+    <h2 id="menu">Menu</h2>
+    <p>
+      <img src="https://www.w3schools.com/w3images/croissant.jpg" alt="Croissant" height="120" style="border-radius:16px;">
+      <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Sandwich" height="120" style="border-radius:16px;">
+      <img src="https://www.w3schools.com/w3images/popsicle.jpg" alt="Popsicle" height="120" style="border-radius:16px;">
+    </p>
+    <table>
+      <tr><th>Item</th><th>Price</th></tr>
+      <tr><td>Espresso</td><td>UGX 16,000</td></tr>
+      <tr><td>Cappuccino</td><td>UGX 20,000</td></tr>
+      <tr><td>Croissant</td><td>UGX 16,000</td></tr>
+      <tr><td>Pancake stack</td><td>UGX 40,000</td></tr>
+      <tr><td>Cherry croissant</td><td>UGX 20,000</td></tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>Guest reviews</h2>
+    <blockquote>The best pancakes I have ever had. I come back every Sunday!</blockquote>
+    <p>Lindah from <cite>The Food Blog</cite></p>
+    <blockquote>Cozy place, friendly people, and the coffee is perfect.</blockquote>
+    <p>Alex</p>
+  </div>
+
+  <div class="card">
+    <h2 id="hours">Opening Hours</h2>
+    <dl>
+      <p>Follow us on <a href="https://www.instagram.com" target="_blank">Instagram</a></p>
+      <dt>Monday to Friday</dt>
+      <dd>7:00 to 17:00</dd>
+      <dt>Saturday and Sunday</dt>
+      <dd>8:00 to 15:00</dd>
+    </dl>
+  </div>
+
 </body>
 </html>
